@@ -1,3 +1,16 @@
+@charset "UTF-8";
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+
+
+
 /* Estilos Gerais */
 body {
     font-family: 'Roboto', sans-serif;
@@ -12,7 +25,7 @@ header {
     justify-content: space-between;
     align-items: center;
     background-color: #004d40;
-    padding: 10px 20px;
+    padding: 12px 24px;
     position: fixed;
     width: 100%;
     top: 0;
@@ -27,6 +40,7 @@ header nav ul {
     list-style: none;
     display: flex;
     margin: 0;
+    gap: 24px;
 }
 
 header nav ul li {
@@ -188,4 +202,74 @@ footer {
     #contato form {
         width: 10%;
     }
+
+    img{
+        max-width: 100%;
+        height: auto;
+    }
+
+     /* Tablet */
+     @media (max-width: 768px) {
+     /* menu, títulos e seções se ajustam aqui */
+     }
+
+     /* Celular */
+     @media (max-width: 480px) {
+     /* tudo em uma coluna, fonte menor, botão maior */
+     }
+
+     @media (max-width: 768px) {.container {flex-direction: column;
+     align-items: center;}
+     }
+
+     .quem-somos {
+     display: flex;
+     align-items: center;
+     gap: 48px;
+     max-width: 1200px;
+     margin: 0 auto;
+     padding: 64px 24px;
+     }
+
+     .quem-somos img {
+     width: 45%;
+     max-height: 420px;
+     object-fit: cover; /* corta sem deformar */
+     border-radius: 16px;
+     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+     }
+
+     .quem-somos .texto {
+     flex: 1;
+     }
+
+     .quem-somos h2 {
+     font-size: 36px;
+     margin-bottom: 16px;
+     color: #064e3b;
+     }
+
+     .quem-somos p {
+     font-size: 18px;
+     line-height: 1.7; /* respiro entre as linhas */
+     color: #333;
+     }
+
+     /* Celular: imagem em cima, texto embaixo */
+     @media (max-width: 768px) {
+     .quem-somos {
+     flex-direction: column;
+     padding: 40px 20px;
+     }
+
+     .quem-somos img {
+     width: 100%;
+     max-height: none; /* altura automática */
+     }
+
+     .quem-somos h2 {
+     font-size: 28px;
+     }
+     }
+
 }
